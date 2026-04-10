@@ -54,7 +54,7 @@ void translate_address(int logical_addr) {
     int frame_num = page_num + 10; 
     int physical_addr = (frame_num * PAGE_SIZE) + offset;
 
-    printf("\n--- Paging Translation ---");
+    printf("\n Paging Translation ");
     printf("\nLogical Address: %d", logical_addr);
     printf("\nPage: %d, Offset: %d", page_num, offset);
     printf("\nPhysical Address: %d (Frame %d + Offset %d)\n", physical_addr, frame_num, offset);
