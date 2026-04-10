@@ -18,7 +18,7 @@ MemoryBlock blocks[MAX_BLOCKS] = {
 };
 pthread_mutex_t lock;
 
-// --- PART 1: Allocation Algorithms ---
+//Allocation Algorithms
 
 int find_best_fit(int request_size) {
     int best_idx = -1;
@@ -44,7 +44,7 @@ int find_worst_fit(int request_size) {
     return worst_idx;
 }
 
-// --- PART 2: Paging Simulation ---
+// Paging Simulation 
 
 void translate_address(int logical_addr) {
     int page_num = logical_addr / PAGE_SIZE;
@@ -60,7 +60,7 @@ void translate_address(int logical_addr) {
     printf("\nPhysical Address: %d (Frame %d + Offset %d)\n", physical_addr, frame_num, offset);
 }
 
-// --- PART 3: Threading Logic ---
+//: Threading Logic 
 
 void* process_request(void* arg) {
     int request_size = *((int*)arg);
